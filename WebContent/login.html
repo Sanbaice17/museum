@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+   <link rel="stylesheet" href="/training01/css/userform.css">
+    <title>赛博博物馆用户登录</title>
+</head>
+<body>
+    <div class="userform">
+        <div class="userform_header">
+        <h3>系统登录</h3>
+        </div>
+        <div class="userform_body">
+            <form action="loginServlet" method="post">
+                <div class="form-item">
+                    <label for="name">用户名:</label>
+                    <input type="text" name="name" id="name" placeholder="请输入用户名">
+                </div>
+                <div class="form-item">
+                    <label for="password">密 码:</label>
+                    <input type="password" name="password" id="password" placeholder="请输入密码">
+                </div>
+                    <div class="form-item btn-group">
+                        <div>
+                            <input type="submit" value="登录" >
+                        </div>
+                    </div>
+ 				<p class="register-link">
+                	<a href="addUser.html">前往注册</a>
+            	</p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

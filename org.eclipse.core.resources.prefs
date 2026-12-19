@@ -1,0 +1,11 @@
+eclipse.preferences.version=1
+encoding//WebContent/addExhibition.jsp=UTF-8
+encoding//WebContent/css/userform.css=UTF-8
+encoding//src/museum/BorrowAddServlet.java=UTF-8
+encoding//src/museum/BorrowDAO.java=UTF-8
+encoding//src/museum/BorrowService.java=UTF-8
+encoding//src/museum/DBHelper.java=UTF-8
+encoding//src/museum/ExhibitionAddServlet.java=UTF-8
+encoding//src/museum/ExhibitionDeleteServlet.java=UTF-8
+encoding//src/museum/ExhibitionEditServlet.java=UTF-8
+encoding//src/museum/ExhibitionRecentServlet.java=UTF-8
